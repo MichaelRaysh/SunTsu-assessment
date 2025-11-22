@@ -1,0 +1,425 @@
+/* Basic layout helpers */
+
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.site-header {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0.75rem 0;
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header__logo {
+  font-weight: 600;
+  text-decoration: none;
+  color: #222;
+  display: block;
+}
+
+.main-logo {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+.site-header__menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header__menu a {
+  text-decoration: none;
+  color: #333;
+}
+
+.site-main {
+  min-height: 60vh;
+}
+
+.site-footer {
+  background: #f25a2c;
+  border-top: 1px solid #e5e5e5;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  font-size: 0.875rem;
+  color: white;
+  text-align: center;
+  font-size: 1rem;
+
+}
+
+/* Sections used in the assessment */
+
+.suntsu-hero {
+  padding: 4rem 0;
+}
+
+.suntsu-feature-grid {
+  padding: 3rem 0;
+  background-color: #f8f8f8;
+}
+
+.feature-cards {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1;
+  min-width: 280px;
+  max-width: 100%;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  word-wrap: break-word;
+      min-height: 270px;
+}
+
+.feature-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  cursor: pointer
+}
+
+.feature-card_title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f25a2c;
+  margin: 0 0 1rem 0;
+}
+
+.feature-card_text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  margin: 0 0 1.5rem 0;
+  flex-grow: 1;
+}
+
+.feature-card-button {
+  background: #f25a2c;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+
+.feature-card-button:hover {
+  background: #d94920;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(242, 90, 44, 0.3);
+}
+
+/* My CSS */
+
+.new-hero{
+  width: 100%;
+  height: auto;
+}
+
+
+.suntsu-hero__title, .products-table__title{
+  font-family: 'Arial Black', sans-serif;
+  margin-top: 0px;
+  color: #f25a2c;
+ font-size: 2.5rem;
+line-height: 1.2;
+text-align: center;
+}
+
+.suntsu-hero__subtitle{
+  font-size: 1.25rem;
+   color: black;
+  margin-top: 1rem;
+  text-align: center;
+  font-style: italic;
+  font-weight: 600;
+  
+}
+
+.suntsu-product-highlights {
+  padding: 4rem 0;
+  background-color: white;
+}
+
+.product-highlights__title{
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+  margin: 0 0 3rem 0;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.product-card {
+  background: #f8f8f8;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 2px solid #e5e5e5;
+  transition: all 0.3s ease;
+  cursor: pointer
+}
+
+.product-card:hover {
+  border-color: #f25a2c;
+  box-shadow: 0 4px 12px rgba(242, 90, 44, 0.2);
+  transform: translateY(-3px);
+}
+
+.product-card__name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 0.75rem 0;
+}
+
+.product-card__category {
+  font-size: 0.95rem;
+  color: #f25a2c;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+}
+
+.product-card__part-number {
+  font-size: 0.9rem;
+  color: #666;
+  font-family: 'Courier New', monospace;
+  margin: 0;
+}
+  
+.product-highlights__title {
+    font-family: 'Arial Black', sans-serif;
+    color: #f25a2c;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    text-align: center;
+}
+
+
+.suntsu-hero-title{
+  font-family: 'Arial Black', sans-serif;
+  margin-top: 2rem;
+  color: #f25a2c;
+ font-size: 3rem;
+line-height: 1.2;
+margin: 1.5 0 1.5rem 0;
+text-align: center;
+}
+
+.site-header__logo-img{
+  height: 50px;
+  width: auto;
+  max-width: 200px;
+}
+
+.site-header__branding{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.suntsu-button{
+    cursor: pointer;
+    background: #f25a2c;
+    color: white;
+    padding: 12px 32px;
+    border-radius: 25px;
+    border: 2px solid #f25a2c;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    display: inline-block;
+    margin-top: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+.suntsu-button:hover{
+    background:white;
+    color: #f25a2c;
+    border-color: #d94920;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+.suntsu-hero__cta:hover{
+    background: #d94920;
+    border-color: #d94920;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.center-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Products Table */
+.suntsu-products-table {
+  padding: 4rem 0;
+  background-color: #f8f8f8;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.products-table thead {
+  background-color: #f25a2c;
+  color: white;
+}
+
+.products-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.products-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 0.95rem;
+}
+
+.products-table tbody tr:hover {
+  background-color: #f8f8f8;
+}
+
+
+/* Small phones */
+
+
+/* @media only screen and (max-width: 600px) {
+
+
+} */
+
+/* End Small Phone Sizes */
+
+
+
+
+/*   Phone Size   */
+
+@media (max-width: 768px) {
+
+  .feature-cards {
+    flex-direction: column;
+  }
+  
+
+.suntsu-hero-title{
+  font-size: 1.5 rem;
+}
+  .product-grid{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .products-table,
+  .products-table thead,
+  .products-table tbody,
+  .products-table tr,
+  .products-table th,
+  .products-table td {
+    display: block;
+    width: 100%;
+  }
+  
+  .products-table thead {
+    display: none;
+  }
+  
+  .products-table tr {
+    margin-bottom: 1rem;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .products-table td {
+    text-align: left;
+    padding: 0.75rem 1rem;
+    position: relative;
+    padding-left: 50%;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  
+  .products-table td:last-child {
+    border-bottom: none;
+  }
+  
+  .products-table td:before {
+    content: attr(data-label);
+    position: absolute;
+    left: 1rem;
+    width: calc(50% - 2rem);
+    font-weight: 600;
+    color: #1a1a1a;
+  }
+  
+  .products-table tbody tr:hover {
+    background-color: white;
+  }
+  
+  
+}
+
+/* End Phone Sizes */
+
+
+
+
+
+/*   Tablet Sizes   */
+
+
+
+
+
+/* @media (min-width: 1024px) {
+
+
+} */
+
+/* End Tablet Sizes   */
