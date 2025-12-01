@@ -1,3 +1,4 @@
+A proficiency test for an Electronics Company. 
 
 How to install/activate the theme
 
@@ -22,7 +23,7 @@ New site should show up (I have attached a screenshot to show the main body, it 
 
 
 
-Which files you modified
+Which files I modified
 
 frontpage.php
 functions.php
@@ -32,7 +33,7 @@ readme file
 
 
 
-Approximately how much time you spent
+Approximately how much time I spent
 
 4 hours
 
@@ -41,8 +42,9 @@ Approximately how much time you spent
 
 Any assumptions or tradeoffs you made
 
-I wasn't 100% on what you guys wanted for the hero image, so I created a found a similar banner, and made some changes in Photoshop and added in the suntsu logo. 
+I wasn't 100% on what you guys wanted for the hero image, so I created a found a similar banner, and made some changes in Photoshop and added in the suntsu logo. Ideally, I would have the Hero image, and the main content in the same section. 
 
 Everything else, I followed in the order it was listed. 
+
 
 
